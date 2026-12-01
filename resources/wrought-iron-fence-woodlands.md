@@ -25,7 +25,7 @@ faq:
     a: "For most dogs, yes. Small dogs can slip between standard pickets, so ask about puppy pickets, which tighten the spacing near the ground. Our [dog fence guide](/resources/fence-for-dogs-woodlands/) covers where dogs usually get out."
 ---
 
-Drive the lake and golf course streets in The Woodlands and you'll see a lot of black wrought iron fence. It keeps the view open, it suits brick and stone houses, and on many lots it's the only kind of fence the Township allows along the back line. It's also one of the most misunderstood fence types we price.
+Drive the lake and golf course streets in The Woodlands and you'll see a lot of black wrought iron fence. It keeps the view open, it suits brick and stone houses, and on lots where the Township doesn't allow a solid fence along the back line, it's the usual answer. It's also a fence type a lot of people misunderstand.
 
 Here's what a wrought iron fence actually is today, how steel and aluminum compare, what it costs, and how to keep one looking new under the pines in The Woodlands, Porter, New Caney, and Splendora.
 
