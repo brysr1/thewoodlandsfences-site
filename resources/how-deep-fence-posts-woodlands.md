@@ -11,7 +11,7 @@ headline: "How deep should fence posts be? The answer for a Woodlands lot"
 lede: "Depth is the part of a fence you never see and the part that decides whether it stays straight. Here's what we set posts to around The Woodlands, and why the ground here changes the answer."
 read: 4
 image: /assets/images/fences/how-deep-fence-posts-woodlands.png
-alt: "Fence installer plumbing a new pressure-treated wood post in a freshly dug hole, with a level and digging bar beside it and a new cedar privacy fence under tall pines behind, the kind of wooded lot in The Woodlands where post depth matters"
+alt: "New pressure-treated wood fence post standing in a freshly dug post hole next to a pile of dirt and a new cedar privacy fence, with pine straw and tall pines behind on a wooded lot like many in The Woodlands"
 related:
   - /materials/wood-cedar/
   - /resources/compare-fence-quotes-woodlands/
