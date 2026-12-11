@@ -25,7 +25,7 @@ faq:
     a: "New wood needs time to dry before it takes stain well. We'll tell you when your fence is ready. In The Woodlands, stick to a transparent or semi-transparent stain from the Township's list unless you've been approved for something else."
 ---
 
-Knowing how to prepare for fence installation saves you a rescheduled build day and saves us a scramble on site. Most residential fences take one to three days on site, and most delays trace back to something that could have been handled the week before: a missing approval letter, a sprinkler line nobody mentioned, or a dog with nowhere to go once the old fence comes down.
+Knowing how to prepare for fence installation saves you a rescheduled build day and saves us a scramble on site. Most residential fences take one to three days once the crew arrives, and most delays trace back to something that could have been handled the week before: a missing approval letter, a sprinkler line nobody mentioned, or a dog with nowhere to go once the old fence comes down.
 
 Here's what we ask homeowners in The Woodlands, Porter, New Caney, and Splendora to take care of before we start.
 
