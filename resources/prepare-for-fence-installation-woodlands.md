@@ -29,15 +29,17 @@ Knowing how to prepare for fence installation saves you a rescheduled build day 
 
 Here's what we ask homeowners in The Woodlands, Porter, New Caney, and Splendora to take care of before we start.
 
-## 1. Have your approval in writing
+## How to prepare for fence installation, step by step
+
+### 1. Have your approval in writing
 
 Inside The Woodlands, nearly every new or replacement fence needs written approval from your village's Residential Design Review Committee before anything is built. Outside the Township, most neighborhoods have an HOA or deed restrictions with their own review. Don't let anyone start until the approval letter is in hand, and make sure the fence being built matches what was approved: height, material, location, and stain. Our [Woodlands approval guide](/resources/woodlands-fence-approval-rdrc/) walks through the application.
 
-## 2. Find your property pins
+### 2. Find your property pins
 
 The fence should sit entirely on your lot, and in The Woodlands it has to. Pull out the survey from your closing papers and look for the iron rods marked at each corner. They're often buried under an inch or two of grass, pine straw, or soil. If you can find them before build day, layout goes faster. If you can't, or a neighbor questions the line, it's worth having a surveyor reset them. Our [property survey FAQ](/faq/property-survey/) explains what to look for on the drawing.
 
-## 3. Mark the lines 811 won't
+### 3. Mark the lines 811 won't
 
 We request Texas 811 utility locates before every new install. That covers the lines owned by utility companies. It doesn't cover the lines you own:
 
@@ -49,25 +51,25 @@ We request Texas 811 utility locates before every new install. That covers the l
 
 Small flags or a quick sketch on your survey are plenty. If you're not sure where a line runs, tell us that too.
 
-## 4. Clear the fence line
+### 4. Clear the fence line
 
 Give the crew a clear strip on both sides of the line. Move planters, pots, grills, firewood, trampolines, and kids' toys. Trim back shrubs and low branches that hang over the line.
 
 Leave the trees alone, though. In The Woodlands, trees over 6 inches in diameter can't be removed to make room for a fence, and we're used to building around them. If a trunk or root sits right on the line, point it out and we'll plan the post spacing around it.
 
-## 5. Make a plan for pets and kids
+### 5. Make a plan for pets and kids
 
 On a replacement, the old fence comes down before the new one goes up. For part of the job, your yard may be open on one or more sides. Arrange a kennel, a day at a friend's house, or indoor time for dogs, and keep kids out of the work area while posts are being set. Open post holes and wet concrete are hazards for both.
 
-## 6. Talk to your neighbors
+### 6. Talk to your neighbors
 
 If the fence runs along a neighbor's yard, give them a heads-up on the dates. Their yard will be open during tear-out too, and their dog may need the same plan as yours. On a shared fence, settle who's paying for what and which side faces whom before work starts. Our guide to [replacing a shared fence](/resources/replacing-shared-fence-neighbor/) covers those conversations.
 
-## 7. Give the crew access
+### 7. Give the crew access
 
 Tell us how to get into the backyard, where we can park, and where materials can be staged. A clear driveway or a spot near the side gate works well. Unlock gates, share a gate code if your street has one, and let us know about anything we should avoid, like a soft spot in the lawn or a newly sodded bed.
 
-## 8. Turn off the sprinklers and watch the weather
+### 8. Turn off the sprinklers and watch the weather
 
 Shut off sprinkler zones near the fence line a few days before we start, and leave them off until the concrete has had time to cure. On the flatter ground around The Woodlands, Porter, New Caney, and Splendora, clay sits closer to the surface, and in wet months water perches on top of it. Post holes can slough in or fill with water. We never pour concrete into a wet hole; we get the water out and set a gravel base first. After a heavy rain, though, the start date may move a day, and we'll call you if it does.
 
