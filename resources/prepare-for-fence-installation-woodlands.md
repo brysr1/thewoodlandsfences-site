@@ -11,7 +11,7 @@ headline: "How to prepare for fence installation: 8 things to do before the crew
 lede: "The quote is signed and the date is on the calendar. A little prep on your end keeps build day on schedule and keeps surprises out of the fence line."
 read: 4
 image: /assets/images/fences/prepare-for-fence-installation-woodlands.png
-alt: "Backyard fence line staked out with string, marker flags, and new wood posts beside a stack of cedar pickets, under tall pines on a wooded lot, ready for fence installation in The Woodlands"
+alt: "Backyard fence line marked with orange string and flags, with new wood posts set and a stack of fence pickets on the lawn, under tall pines on a wooded lot ready for fence installation in The Woodlands"
 related:
   - /process/
   - /faq/texas-811/
