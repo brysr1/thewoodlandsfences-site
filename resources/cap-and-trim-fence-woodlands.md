@@ -27,7 +27,7 @@ faq:
 
 A cap and trim fence is a wood privacy fence with two extra boards across the top: a flat cap over the posts and pickets, and a trim board just under it. On new cedar fences in The Woodlands, it's the upgrade we're asked about most often.
 
-The look is only part of it. On a lot under pines, where a fence rarely dries out, the top boards do real work. They come with tradeoffs too, so here's how we explain them when we walk a lot.
+The look is only part of it. On a lot under pines, where a fence rarely dries out, the top boards do real work, with a few tradeoffs.
 
 ## What a cap and trim fence is
 
@@ -44,7 +44,7 @@ Together they turn the uneven top edge of a picket fence into one clean line. A 
 
 The top of every picket and post is cut end grain, and end grain soaks up water much faster than the face of a board. On an uncapped fence, each picket top takes the rain straight on and stays wet longer under a pine canopy. A cap covers all of that end grain at once and sheds water to the sides.
 
-To be fair about it: most fences around here fail at the ground, not at the top. A cap won't save a post set in a hole that held water. That comes down to how the posts go in and whether there's a rot board.
+To be fair, most fences around here fail at the ground, not at the top, and a cap won't save a post set in a hole that held water.
 
 ### It ties the top of the fence together
 
@@ -58,7 +58,7 @@ A capped fence shows one level edge instead of a row of picket tops, which is wh
 
 - **More material and labor.** A cap and trim adds boards, fasteners, and time to every foot of fence, so it costs more than a plain top.
 - **A shelf for pine needles.** The flat top of the cap catches needles, leaves, and pollen. Left there, wet debris holds water against the wood. Blowing it off when you clean the gutters takes care of it.
-- **The first board to weather.** The cap faces straight up into sun and rain, so it usually grays and checks before the rest of the fence. Include it every time you restain. Our [staining and power washing page](/fence-staining-power-washing/) covers how we prep and seal a fence.
+- **The first board to weather.** The cap faces straight up into sun and rain, so it usually grays and checks before the rest of the fence. Include it every time you restain. See our [staining and power washing page](/fence-staining-power-washing/).
 
 ## How a cap fits The Woodlands' height rules
 
@@ -70,7 +70,7 @@ In Porter, New Caney, and Splendora, an HOA usually sets the height if you have 
 
 ## Adding a cap to an existing fence
 
-It can be done, but it's rarely as simple as nailing a cap board on top. The cap has to fasten to something solid, and on a typical dog-eared picket privacy fence, the posts often stop short of the tops of the pickets. When they do, we add wood framing along the top of the fence so the cap has something to attach to, and the dog-eared tops get cut to a straight line before the cap and trim go on. That extra framing is part of why adding a cap later costs more than building it in from the start.
+It can be done, but it's rarely as simple as nailing a cap board on top. The cap has to fasten to something solid, and on a typical dog-eared picket privacy fence, the posts often stop short of the tops of the pickets. When they do, we add wood framing along the top of the fence so the cap has something to attach to, and the dog-eared tops get cut to a straight line before the cap and trim go on. That framing adds material and labor, so it belongs in the estimate.
 
 The posts also need to be solid and plumb. On a fence with leaning posts, a cap just follows the lean and makes it easier to see.
 
