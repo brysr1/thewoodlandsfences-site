@@ -56,7 +56,7 @@ A capped fence shows one level edge instead of a row of picket tops, which is wh
 
 ## What it adds to your upkeep
 
-- **More material and labor.** A cap and trim adds boards, fasteners, and time to every foot of fence, so it costs more than a plain top. A good quote lists it separately so you can see the difference.
+- **More material and labor.** A cap and trim adds boards, fasteners, and time to every foot of fence, so it costs more than a plain top.
 - **A shelf for pine needles.** The flat top of the cap catches needles, leaves, and pollen. Left there, wet debris holds water against the wood. Blowing it off when you clean the gutters takes care of it.
 - **The first board to weather.** The cap faces straight up into sun and rain, so it usually grays and checks before the rest of the fence. Include it every time you restain. Our [staining and power washing page](/fence-staining-power-washing/) covers how we prep and seal a fence.
 
@@ -70,7 +70,9 @@ In Porter, New Caney, and Splendora, an HOA usually sets the height if you have 
 
 ## Adding a cap to an existing fence
 
-It can be done when the fence is in good shape. The posts need to be solid and plumb, and the picket tops get cut to a consistent line first. On a fence with leaning posts, a cap just follows the lean and makes it easier to see.
+It can be done, but it's rarely as simple as nailing a cap board on top. The cap has to fasten to something solid, and on a typical dog-eared picket privacy fence, the posts often stop short of the tops of the pickets. When they do, we add wood framing along the top of the fence so the cap has something to attach to, and the dog-eared tops get cut to a straight line before the cap and trim go on. That extra framing is part of why adding a cap later costs more than building it in from the start.
+
+The posts also need to be solid and plumb. On a fence with leaning posts, a cap just follows the lean and makes it easier to see.
 
 ## Is a cap and trim worth it?
 
