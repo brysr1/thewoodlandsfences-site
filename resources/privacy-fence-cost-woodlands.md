@@ -69,7 +69,7 @@ Most lots here have sandy or fine-sandy loam on top of a clay and plinthite subs
 
 ### Gates
 
-A walk gate adds a heavier post, hinges, a latch, and framing. A double drive gate adds more, and a wide one may call for a steel post or a wheel. Count your gates before you budget, since each one is its own line item.
+A walk gate adds a heavier post, hinges, a latch, and framing. A double drive gate adds more, and a wide one may call for a steel post or a wheel. Count your gates before you budget.
 
 ### Tear-out of the old fence
 
