@@ -20,7 +20,7 @@ faq:
   - q: "Can I split the cost with my neighbor?"
     a: "Many neighbors do, but Texas has no state law that requires it. Agree on the style, the line, and who pays what in writing before the old fence comes down. Our [shared fence guide](/resources/replacing-shared-fence-neighbor/) covers what to settle first."
   - q: "Is stain included in a privacy fence price?"
-    a: "We list staining as its own line so you can see what it costs. New wood takes stain best once it has dried out, so the stain visit is often scheduled after the build. See [fence staining](/fence-staining-power-washing/)."
+    a: "Staining is noted as a separate line on our quote. New wood takes stain best once it has dried out, so the stain visit is often scheduled after the build. See [fence staining](/fence-staining-power-washing/)."
   - q: "Can I pay for a fence over time?"
     a: "Yes. We work with Hearth, which offers plans from a 550 credit score and possible 0% offers at 680 and above. Hearth sets the rate and term. Details are on our [financing page](/financing/)."
 ---
@@ -73,7 +73,7 @@ A walk gate adds a heavier post, hinges, a latch, and framing. A double drive ga
 
 ### Tear-out of the old fence
 
-Removing an old fence, breaking out old footings, and hauling it away is real labor. We list it as its own line on the quote so you can see what it costs. Check that every bid accounts for it.
+Removing an old fence, breaking out old footings, and hauling it away is real labor. Our quote notes it as a separate line and includes it in the total. Check that every bid accounts for it.
 
 ## Where not to save
 
