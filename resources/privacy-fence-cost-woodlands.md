@@ -31,12 +31,13 @@ Here's how to rough out a budget before anyone measures, so the written quote do
 
 ## Start with the per-foot range
 
-Inside The Woodlands, a privacy fence almost always means wood. Vinyl and unscreened chain link aren't allowed, so the real choice is between cedar and pressure-treated pine, sometimes with galvanized steel posts on the inside. From our [pricing guide](/pricing-guide/), typical installed ranges are:
+Inside The Woodlands, a privacy fence almost always means wood. Vinyl and unscreened chain link aren't allowed, so the real choice is between cedar and pressure-treated pine, sometimes with galvanized steel posts on the inside.
 
-- **Pressure-treated pine:** $25 to $35 per linear foot
-- **Cedar:** $30 to $47 per linear foot
+Our [pricing guide](/pricing-guide/) lists pressure-treated pine at $25 to $35 per linear foot installed and cedar at $30 to $47. The bottom of those ranges is a lighter budget build, usually two rails and no rot board. It's a real option for a tight budget, but it isn't the same fence as a well-built cedar one.
 
-Those ranges assume a fence built to last here: posts at least 24 inches deep with 80 pounds of concrete each, three rails, a rot board, and galvanized fasteners. A bid far below the low end is usually missing one of those.
+### Where a well-built fence starts
+
+The fences we build most often have posts at least 24 inches deep with 80 pounds of concrete each, three rails, a rot board, and galvanized fasteners. Built that way, pressure-treated pine starts in the **low $30s per linear foot**, and cedar starts just above it. Below that, something in the build is being given up.
 
 ## Turn it into a backyard number
 
@@ -44,9 +45,9 @@ Walk your lot and add up each side you plan to fence. Leave out any run your nei
 
 ### A worked example
 
-Say your back and side lines add up to 150 feet. At the cedar range, that's roughly **$4,500 to $7,050**. In pressure-treated pine, it's about **$3,750 to $5,250**. Stretch it to 200 feet of cedar and the range becomes about **$6,000 to $9,400**.
+Say your back and side lines add up to 150 feet. A well-built pressure-treated pine fence would start at about **$4,700**, and cedar at about **$5,000**, with cedar running up toward **$7,000** as the design and lot get more involved. Stretch it to 200 feet of cedar and you're looking at roughly **$6,600 to $9,400**.
 
-Treat that as a budget, not a price. Where your yard lands in the range depends on the factors below.
+Treat that as a budget, not a price.
 
 ## What moves privacy fence cost in The Woodlands
 
@@ -60,7 +61,7 @@ Most backyard privacy fences here are 6 feet. The standards allow solid fences u
 
 ### Trees on the line
 
-Mature pines and hardwoods are why people buy here, and they add labor to a fence. Trees over 6 inches in diameter can't come out to make room for a fence in The Woodlands, so the line jogs around trunks and crews dig around roots by hand. Our guide to [building a fence around trees](/resources/woodlands-fences-around-trees/) shows how that usually plays out.
+Mature pines and hardwoods add labor to a fence. Trees over 6 inches in diameter can't come out to make room for a fence in The Woodlands, so the line jogs around trunks and crews dig around roots by hand. Our guide to [building a fence around trees](/resources/woodlands-fences-around-trees/) shows how that usually plays out.
 
 ### Wet ground
 
@@ -72,11 +73,11 @@ A walk gate adds a heavier post, hinges, a latch, and framing. A double drive ga
 
 ### Tear-out of the old fence
 
-Removing an old fence, breaking out old concrete footings, and hauling it all away is real labor. Our quotes include it, but check every bid for it, because some leave it off.
+Removing an old fence, breaking out old footings, and hauling it away is real labor. Ours is included; check that every bid includes it.
 
 ## Where not to save
 
-The cheapest places to cut are the ones that cost the most later. Shallower posts, two rails instead of three, skipping the rot board, or plain steel fasteners on treated lumber can all lower a bid. They also lead to the leaning sections, warped pickets, and rust streaks that bring people back to us in five years. If you need to trim the budget, shorten the run, pick pine pickets over cedar, or drop the cap before you give up anything below the ground.
+The cheapest places to cut are the ones that cost the most later. Shallower posts, two rails instead of three, skipping the rot board, or plain steel fasteners on treated lumber can all lower a bid. They also lead to leaning sections, warped pickets, and rust streaks within a few years. If you need to trim the budget, shorten the run, pick pine pickets over cedar, or drop the cap before you give up anything below the ground.
 
 In Porter, New Caney, and Splendora, the same math applies. Your HOA, if you have one, may name a style or stain that affects material cost, so check its rules before you settle on a design.
 
@@ -84,4 +85,4 @@ In Porter, New Caney, and Splendora, the same math applies. Your HOA, if you hav
 
 We'll walk the line, check your village or HOA rules, and send a written quote that itemizes every piece above. [Request a free estimate](/contact/) or call (713) 331-9385.
 
-<p class="fx-note">Price ranges are typical installed costs from our pricing guide and are not a quote. Approval, height, material, and tree rules summarized from The Woodlands Township's 2024 Residential Development Standards (recorded December 10, 2024). The recorded standards and your Neighborhood Criteria control, and they can change. Soil description based on USDA NRCS Web Soil Survey (SSURGO) data for Montgomery County.</p>
+<p class="fx-note">Price ranges are typical installed costs and are not a quote. Approval, height, material, and tree rules summarized from The Woodlands Township's 2024 Residential Development Standards (recorded December 10, 2024). The recorded standards and your Neighborhood Criteria control, and they can change. Soil description based on USDA NRCS Web Soil Survey (SSURGO) data for Montgomery County.</p>
