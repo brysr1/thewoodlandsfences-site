@@ -73,7 +73,7 @@ A walk gate adds a heavier post, hinges, a latch, and framing. A double drive ga
 
 ### Tear-out of the old fence
 
-Removing an old fence, breaking out old footings, and hauling it away is real labor. Ours is included; check that every bid includes it.
+Removing an old fence, breaking out old footings, and hauling it away is real labor. We list it as its own line on the quote so you can see what it costs. Check that every bid accounts for it.
 
 ## Where not to save
 
