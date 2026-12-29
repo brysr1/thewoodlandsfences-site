@@ -10,8 +10,8 @@ topic: "Repairs"
 headline: "How to fix a leaning fence: find out why it moved before you push it back"
 lede: "A fence that leans after a wet week or a windy front is telling you something about its posts. Here's how to read it, what you can do this weekend, and when the post has to come out."
 read: 4
-image: /assets/images/fences/fix-leaning-fence-woodlands.png
-alt: "Cedar privacy fence along a wet winter lawn with one post tilted out of line, under tall pines on a wooded lot near The Woodlands, the kind of leaning fence that needs a post reset"
+image: /assets/images/fences/fix-leaning-fence-woodlands.jpg
+alt: "Weathered gray wood privacy fence leaning out of line along a leaf-covered lawn, with autumn leaves hanging over the top boards, the kind of leaning fence that needs its posts checked"
 related:
   - /maintenance-repair/
   - /resources/how-deep-fence-posts-woodlands/
